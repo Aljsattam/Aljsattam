@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Aljawharah Sattam, Computer Science, University of Hail. Always curious. Always building."></p>
+<p align="center"><img src="assets/header-v3.svg" width="100%" alt="Aljawharah Sattam, Computer Science, University of Hail. Always curious. Always building."></p>
 
 <p align="center">
 New ideas excite me, and I love building them with people. 💛<br>
@@ -10,10 +10,10 @@ I start from a real problem at work and create the system that solves it.
 <h3 align="center">Projects</h3>
 
 <p align="center">
-  <img src="assets/mirqab.svg" width="49%" alt="Mirqab Platform: School directory with building data, network measurements and an admin panel. PHP, MySQL, JavaScript, Leaflet">
-  <img src="assets/najm.svg" width="49%" alt="Najm Drone: Mobile app for reporting traffic accidents with GPS location and request tracking. Flutter, Firebase, Google Maps">
-  <img src="assets/flower.svg" width="49%" alt="Flower E-commerce: Online flower shop with an interactive cart and order form. HTML, CSS, JavaScript, PHP">
-  <img src="assets/mnist.svg" width="49%" alt="MNIST Digit Recognition: Neural network that recognizes handwritten digits. Python, Jupyter">
+  <img src="assets/mirqab-v3.svg" width="49%" alt="Mirqab Platform: School directory with building data, network measurements and an admin panel. PHP, MySQL, JavaScript, Leaflet">
+  <img src="assets/najm-v3.svg" width="49%" alt="Najm Drone: Mobile app for reporting traffic accidents with GPS location and request tracking. Flutter, Firebase, Google Maps">
+  <img src="assets/flower-v3.svg" width="49%" alt="Flower E-commerce: Online flower shop with an interactive cart and order form. HTML, CSS, JavaScript, PHP">
+  <img src="assets/mnist-v3.svg" width="49%" alt="MNIST Digit Recognition: Neural network that recognizes handwritten digits. Python, Jupyter">
 </p>
 
 <p align="center"><sub>The project repositories are currently private.</sub></p>
