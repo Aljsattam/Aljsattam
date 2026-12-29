@@ -7,6 +7,8 @@ I start from a real problem and build a working prototype that solves it.
 
 <p align="center">💡 <b>Curious</b> &nbsp; 🎨 <b>Creative</b> &nbsp; 🎯 <b>Responsible</b> &nbsp; 🤝 <b>Team player</b></p>
 
+<p align="center"><a href="https://www.linkedin.com/in/aljawharah-sattam"><img src="assets/linkedin.svg" alt="Connect on LinkedIn"></a></p>
+
 <h3 align="center">Projects</h3>
 
 <p align="center">
