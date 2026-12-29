@@ -1,9 +1,11 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Aljawharah Sattam, Computer Science, University of Hail. Find the problem. Build the solution."></p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Aljawharah Sattam, Computer Science, University of Hail. Always curious. Always building."></p>
 
 <p align="center">
-I start from a real problem at work and build the system that solves it.<br>
-<b>Practical solutions</b> · <b>Ownership</b> · <b>New ideas</b> · <b>Teamwork</b>
+New ideas excite me, and I love building them with people. 💛<br>
+I start from a real problem at work and create the system that solves it.
 </p>
+
+<p align="center">💡 <b>Curious</b> &nbsp; 🎨 <b>Creative</b> &nbsp; 🎯 <b>Responsible</b> &nbsp; 🤝 <b>Team player</b></p>
 
 <h3 align="center">Projects</h3>
 
