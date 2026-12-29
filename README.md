@@ -2,7 +2,7 @@
 
 <p align="center">
 New ideas excite me, and I love building them with people. 💛<br>
-I start from a real problem at work and create the system that solves it.
+I start from a real problem and build a working prototype that solves it.
 </p>
 
 <p align="center">💡 <b>Curious</b> &nbsp; 🎨 <b>Creative</b> &nbsp; 🎯 <b>Responsible</b> &nbsp; 🤝 <b>Team player</b></p>
@@ -16,7 +16,7 @@ I start from a real problem at work and create the system that solves it.
   <img src="assets/mnist-v4.svg" width="49%" alt="MNIST Digit Recognition: Neural network that recognizes handwritten digits. Python, Jupyter">
 </p>
 
-<p align="center"><sub>The project repositories are currently private.</sub></p>
+<p align="center"><sub>These are academic and training projects that run locally. The repositories are currently private.</sub></p>
 
 <h3 align="center">Technologies</h3>
 
