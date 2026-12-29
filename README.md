@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header-v3.svg" width="100%" alt="Aljawharah Sattam, Computer Science, University of Hail. Always curious. Always building."></p>
+<p align="center"><img src="assets/header-v4.svg" width="100%" alt="Aljawharah Sattam, Computer Science, University of Hail. Always curious. Always building."></p>
 
 <p align="center">
 New ideas excite me, and I love building them with people. 💛<br>
